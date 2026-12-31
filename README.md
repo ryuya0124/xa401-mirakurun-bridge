@@ -94,3 +94,9 @@ WindowsのWinUI番組表向けに、`GET /xa401/api/native/guide`で観測済み
 探索・XMLはdevice.py、DTCP受信はreceiver.py、受信の共有単位はsession.py、2枠管理と互換APIはserver.py、SIT解析とキャッシュはepg.py、収集はcollector.py、HTTPS中継はlan_proxy.py、Host/Origin検査はhttp_security.pyに分離しています。PC録画はrecording.py／ts_file.py、管理APIはrecording_api.py、XA401直接再生はrecorded_playback.py、標準録画UIへの変換はkonomi_recordings.py、ブラウザー側の時間ソースはweb/native-player.mjsです。配備用コードはdeploy/、検査はtests/です。
 
 依存はuv.lockで固定し、CIでも同じロックを使用します。最新版でも未修正のecdsaリスク1件が残ります。[監査結果と残る制約](SECURITY.md)を確認してください。
+
+## 開発を応援する
+
+このプロジェクトが役に立ったら、[GitHub Sponsors](https://github.com/sponsors/ryuya0124) で開発を応援していただけるとうれしいです。
+
+[![開発を応援する](https://img.shields.io/badge/Sponsor-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/ryuya0124)
